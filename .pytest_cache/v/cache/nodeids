@@ -1,0 +1,7 @@
+[
+  "tests/test_logger.py::test_logging",
+  "tests/test_login.py::test_login_page",
+  "tests/test_login.py::test_open_saucedemo",
+  "tests/test_open_site.py::test_open_saucedemo",
+  "tests/test_valid_login.py::test_valid_login"
+]
